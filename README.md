@@ -1,22 +1,28 @@
 # <img src="assets/icon.png" width="40" height="40" align="absmiddle" alt="DirDeck 图标"> 重新定义 Mac 文件管理 <sup><sub>简体中文 · [English](README.en.md)</sub></sup>
 
-<p><strong>像浏览器一样管理，像瑞士军刀一样处理。</strong></p>
-<p>DirDeck 是 Mac 上的一站式文件工作台。<br>从找文件、看内容，到改图片、拆 PDF、整理桌面，在文件旁边完成。</p>
+DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开，按空格看压缩包里的文档，选几份 PDF 调好顺序再合并。从找文件到清理磁盘，都能在 DirDeck 里完成。
 
 <p>
   <a href="https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12"><strong>前往 Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/">探索官网</a> ·
-  <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a>
+  <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a> ·
+  <a href="#wechat">微信用户交流群</a>
 </p>
 <p><sub>macOS 15 及以上 · 7 天全功能试用 · 无需注册 DirDeck 账号</sub></p>
 
 ![DirDeck 工作区：项目、素材与交付目录并排打开，标签页和收藏栏留住常用位置](assets/screenshots/workspaces.webp)
 
-## 也许是你用过的最强大的文件管理软件
+## DirDeck 2.3 有哪些新用法？
 
-标签页与分屏让多个目录同时可见；超级预览让你先看清内容；图片、PDF、压缩包与重命名工具，让下一步操作就在手边。少在几个应用间切换，把眼前这份工作做完。
+- **合并 PDF 前先核对页序。** 左边看每份文件的封面和页数，上下拖动调换顺序，右边同步预览合并结果。也可以切回单份文件逐页检查。
+- **对照清单整理文件。** 打开「窗口 → 窗口置顶」，切到其他应用时，DirDeck 还留在前面。
+- **把要发的附件放在一起。** 拖进文件浮窗后可以整组锁定。选中一份按空格预览，双击打开。
 
-[浏览与组织](#browse) · [超级预览](#preview) · [压缩包](#archives) · [闪电搜索](#search) · [文件工具](#tools) · [桌面整理](#desktop) · [随手取用](#floating)
+[查看 2.3 完整更新日志 →](https://dirdeck.com/changelog/#v2-3)
+
+## 从找文件到整理磁盘
+
+[浏览与组织](#browse) · [超级预览](#preview) · [压缩包](#archives) · [闪电搜索](#search) · [文件工具](#tools) · [磁盘清理](#storage) · [桌面整理](#desktop) · [随手取用](#floating)
 
 <sub>下方为真实产品截图；展示功能以所安装版本为准，公开版本信息请查看 App Store 与更新日志。</sub>
 
@@ -28,7 +34,11 @@
 
 **要对照，就并排放。** 12 种分屏布局、1–4 个窗格，每栏保留自己的浏览位置，文件可以跨栏拖放。把目录、标签页和布局存成工作区，下次接着用；自动记住调整，或只在手动保存时更新，由你决定。
 
-![彩色标签分组、多层级收藏夹与文件预览，同在一个窗口](assets/screenshots/nested-bookmarks.webp)
+![多级收藏夹、标签页和并排打开的文件夹](assets/screenshots/nested-bookmarks.webp)
+
+**不记得文件藏在哪一层？** 用「文件夹透视」把各级子文件夹里的文件放在一起筛选。想看清项目结构，就用「文件导图」展开分支，选中文件按空格预览。直接在图里重命名或移动文件，磁盘上的文件也会跟着变。
+
+![文件导图展开项目目录，沿分支查看子文件夹和文件](assets/screenshots/file-mind-map.webp)
 
 <a id="preview"></a>
 
@@ -56,9 +66,9 @@
 
 闪电搜索按文件名、路径和筛选条件查找文件，也支持常用的 Everything 搜索语法。搜到后直接预览、复制、移动或打开，不用先跳回原目录。
 
-![闪电搜索：按类型筛选结果，选中文件后直接预览或操作](assets/screenshots/dd-search.webp)
+![闪电搜索浮窗中的查询条件、类型筛选和文件结果](assets/screenshots/dd-search.webp)
 
-先授权需要搜索的位置并建立索引。外接盘可在设备菜单中加入搜索，查询时保持连接；正文内容搜索逐步返回结果。搜索范围取决于访问授权。[查看搜索与权限说明 →](https://dirdeck.com/support/)
+先授权需要搜索的位置并建立索引。外接盘可在设备菜单中加入搜索，查询时保持连接；正文内容搜索逐步返回结果。搜索范围取决于访问授权。[查看搜索与权限说明 →](https://dirdeck.com/support/#faq)
 
 <a id="tools"></a>
 
@@ -70,15 +80,29 @@
 
 | 手头的事 | 在 DirDeck 里完成 |
 | --- | --- |
-| 准备一批图片 | 裁切、旋转、水印、移除背景、调整尺寸、压缩和转换格式 |
+| 准备一批图片 | 裁切、旋转、拼接、打码、加水印、移除背景、调整尺寸、压缩和转换格式 |
 | 交付几页 PDF | 合并、拆分、提取、旋转、压缩或导出图片 |
 | 统一文件名 | 组合替换、前后缀与编号规则，先预览再应用 |
 | 换一种文件格式 | 图片、文稿、PDF 与音视频转换，可用格式随文件和 macOS 支持而异 |
-| 从常用内容开始 | 新建文件模板，或把剪贴板里的文字、图片直接粘贴成文件 |
+| 从常用内容开始 | 用模板新建文档、表格或代码文件，或把剪贴板里的文字、图片直接粘贴成文件 |
 
 | PDF 页面提取 | 批量重命名 |
 | --- | --- |
 | ![选择需要从 PDF 中单独提取的页面](assets/screenshots/pdf-tools.webp) | ![组合批量重命名规则，逐行对照修改前后的文件名](assets/screenshots/batch-rename.webp) |
+
+<a id="storage"></a>
+
+## 磁盘快满了，先看看空间用在哪
+
+在「空间分析」里点开占用最大的色块，逐层找到目录。切到「空间管理」，按大小、类型或日期筛选文件，也能单独看微信、飞书和部分 AI 工具占了多少空间。
+
+![空间管理展示大文件列表、通讯应用与 AI 工具的空间占用](assets/screenshots/space-management.webp)
+
+清缓存前，展开分类看看具体有哪些文件，再勾选要清理的项目。卸载应用时，可以一起检查关联文件，遇到共用文件会有提示。
+
+| 磁盘清理 | 软件卸载 |
+| --- | --- |
+| ![按类别检查缓存和日志，勾选要清理的项目](assets/screenshots/disk-cleaner.webp) | ![选中应用后检查关联文件](assets/screenshots/app-uninstaller.webp) |
 
 <a id="desktop"></a>
 
@@ -100,7 +124,7 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 ### 熟悉的 Mac 用法，接着用
 
-导入 Finder 收藏，继续使用已有标签；按需配置右键菜单、文件夹图标、终端和编辑器。通过 macOS 支持的方式连接 SMB、AFP、NFS、WebDAV 与只读 FTP，写入能力取决于协议与服务器权限。
+导入 Finder 收藏，继续使用已有标签。「最近使用」可以只看文件或文件夹。按需配置右键菜单、文件夹图标、终端和编辑器。通过 macOS 支持的方式连接 SMB、AFP、NFS、WebDAV 与只读 FTP，写入能力取决于协议与服务器权限。
 
 ## 从下一份文件开始
 
@@ -108,7 +132,19 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 macOS 15 及以上。首次使用可体验 7 天全部功能，试用本身不自动扣费。到期后可选择年度或终身使用权；年度使用权自动续费，价格与购买条件以 App Store 和购买页面为准。
 
-[官网](https://dirdeck.com/) · [更新日志](https://dirdeck.com/changelog/) · [使用支持](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
+想让文件夹默认用 DirDeck 打开？在支持的 Mac 上使用 macOS 26 或以上系统，可安装[官网预览版](https://dirdeck.com/direct/)，沿用同一台 Mac 上有效的商店版年订阅或永久使用权。首次试用、购买和续订请用商店版。
+
+[官网](https://dirdeck.com/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
+
+<a id="wechat"></a>
+
+## DirDeck 微信用户交流群
+
+用微信扫码进群，聊聊你平时怎么整理文件，也可以直接问用法。
+
+<a href="https://dirdeck.com/support/#wechat"><img src="https://dirdeck.com/wechat-group.png" width="236" height="236" alt="DirDeck 微信用户交流群二维码"></a>
+
+群码定期失效。扫码失败时，请[查看官网群码](https://dirdeck.com/support/#wechat)或[发邮件索取邀请](mailto:fxapps@163.com)。
 
 ## 一起把日常文件工作变顺手
 

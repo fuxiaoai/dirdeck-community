@@ -34,3 +34,9 @@ After PR #48 merged as `e9343443064bf4aa5ebc8ff35cb101b95c8f0f1f`, all 12 cases 
 ## Inline header adjustment
 
 Starting from `83faaa1`, revision `492f2fc` puts the logo, native text title and language switch in that order within one Markdown H1. Both languages pass the 12-case GitHub matrix; desktop checks additionally require the logo and language links to share the same line. Narrow screens wrap naturally without horizontal overflow. Both language links were clicked successfully, and the desktop header was visually inspected. Existing screenshots, expanded sections and tool grids remain unchanged.
+
+## DirDeck 2.3 community update · 2026-12-16
+
+[PR #78](https://github.com/fuxiaoai/dirdeck-community/pull/78) updates both READMEs. Product content at `0acd6f9` uses 14 website screenshots pinned to `4469a104ae08619ac5dbc9d8609cdc089c67ba7a`. Each page loads 1,171,924 image bytes including the icon and the invitation hosted at [dirdeck.com](https://dirdeck.com/support/#wechat).
+
+The offline checks and all 12 GitHub branch layouts passed. Both rendered QR codes decoded to the supplied invitation. An initial additional check sampled a long scroll after 450 ms, before the destination was visible. The browser check now clicks the group link in each language and waits for the whole code to enter the viewport. Both links passed on the updated run.

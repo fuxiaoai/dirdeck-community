@@ -1,10 +1,12 @@
 # Product icon and screenshot provenance
 
-The bilingual community homepage follows the reviewed website narrative and canonical screenshots at [`dirdeck-web@9d8faa1`](https://github.com/fuxiaoai/dirdeck-web/commit/9d8faa17ac5c7d86dbd2c5db147d699112d35f45). It presents product tasks, not a release announcement. The application source is not hosted here.
+The bilingual community homepage follows the reviewed website narrative and canonical screenshots at [`dirdeck-web@4469a10`](https://github.com/fuxiaoai/dirdeck-web/commit/4469a104ae08619ac5dbc9d8609cdc089c67ba7a). The introduction links to the 2.3 release notes. The application source is not hosted here.
 
 `sources.json` records the exact website commit, original paths and SHA-256 hashes for source and output files. Images are extracted from Git, proportionally resized to at most 1800 pixels wide, and encoded as WebP at quality 82. They are never cropped, retouched or reconstructed. The selected current website captures use the Chinese interface, including their English-directory counterparts; the English README labels this explicitly.
 
-Both pages use a single Markdown heading row: a 40-pixel product icon, the text title, then compact language links. Ten screenshots appear in the same order in each language, all visible without expanding any controls. PDF extraction and batch renaming share a two-column Markdown image table. Readers can open a screenshot for full-size detail. Do not replace demonstration captures with private user data. All referenced images, including the icon, must remain below 2 MB per README.
+Both pages use a single Markdown heading row: a 40-pixel product icon, the text title, then compact language links. Fourteen screenshots appear in the same order in each language, all visible without expanding any controls. PDF extraction and batch renaming share a two-column Markdown image table. Readers can open a screenshot for full-size detail. Do not replace demonstration captures with private user data. All referenced images, including the icon, must remain below 2 MB per README.
+
+The group invitation uses the same PNG as the website Contact page. Rotate it on the website, then check that the GitHub image proxy serves the current code in both languages.
 
 ## Reproduce and check
 

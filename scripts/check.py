@@ -13,8 +13,17 @@ for page in pages:
     anchor_sets.append(anchors)
     images = set(re.findall(r'(?:src|srcset)="([^"]+)"|!\[[^\]]*\]\(([^)]+)\)', text))
     images = {a or b for a, b in images}
-    assert len(images) == 11, (page, len(images))
-    assert sum((root / p).stat().st_size for p in images) < 2_000_000, page
+    qr = 'https://dirdeck.com/wechat-group.png'
+    assert qr in images and '#wechat' in text
+    images.remove(qr)
+    assert len(images) == 15, (page, len(images))
+    # Reserve 32 KB for the website-hosted invitation.
+    assert sum((root / p).stat().st_size for p in images) + 32_000 < 2_000_000, page
+    prefix = 'https://dirdeck.com/' + ('en/' if page == pages[1] else '')
+    for path in ['changelog/#v2-3', 'direct/', 'support/#wechat']:
+        assert prefix + path in text, (page, path)
+    for shot in ['disk-cleaner', 'space-management', 'app-uninstaller', 'file-mind-map']:
+        assert f'assets/screenshots/{shot}.webp' in images
     for target in re.findall(r'\]\(([^)]+)\)|(?:href|src|srcset)="([^"]+)"', text):
         target = target[0] or target[1]
         if target.startswith(('https://', 'mailto:')):
@@ -39,6 +48,7 @@ assert anchor_sets[0] == anchor_sets[1]
 assert re.findall(r'assets/screenshots/[^)]+', pages[0].read_text()) == re.findall(r'assets/screenshots/[^)]+', pages[1].read_text())
 manifest = json.loads((root / 'assets/sources.json').read_text())
 assert re.fullmatch('[0-9a-f]{40}', manifest['sourceCommit'])
+assert {asset['output'] for asset in manifest['screenshots']} == images - {'assets/icon.png'}
 for asset in manifest['screenshots']:
     data = (root / asset['output']).read_bytes()
     assert hashlib.sha256(data).hexdigest() == asset['outputSha256'], asset['output']
