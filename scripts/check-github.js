@@ -7,6 +7,10 @@ async page => {
   const url=lang==='zh'?`https://github.com/fuxiaoai/dirdeck-community/tree/${ref}`:`https://github.com/fuxiaoai/dirdeck-community/blob/${ref}/README.en.md`;
   await page.goto(url);
   await page.locator('article.markdown-body').waitFor();
+  const group = page.locator('article img[alt*="微信"],article img[alt*="WeChat"]');
+  await group.scrollIntoViewIfNeeded();
+  await page.waitForFunction(() => document.querySelector('article img[alt*="微信"],article img[alt*="WeChat"]')?.naturalWidth > 180);
+  await group.screenshot({path:`/tmp/dirdeck-community-qr-${lang}.png`});
   for (const theme of ['light','dark']) {
    await page.emulateMedia({colorScheme:theme});
    // Apply GitHub's own native theme selector for a signed-out render audit.
@@ -17,7 +21,7 @@ async page => {
     await article.scrollIntoViewIfNeeded();
     await page.waitForFunction(()=>{
      const images=[...document.querySelectorAll('article img')];
-     return images.length===11 && images.every(i=>i.complete&&i.naturalWidth>0&&i.getClientRects().length>0);
+     return images.length===16 && images.every(i=>i.complete&&i.naturalWidth>0&&i.getClientRects().length>0);
     });
     const facts=await article.evaluate(el=>({
      overflow:el.scrollWidth>el.clientWidth+1,

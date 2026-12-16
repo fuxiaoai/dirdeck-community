@@ -8,9 +8,9 @@ const [website] = process.argv.slice(2).map(p => resolve(p));
 if (!website) throw new Error('Provide the website checkout');
 const sharp = createRequire(`${website}/package.json`)('sharp');
 // Use the reviewed source commit; never silently follow a moving branch.
-const commit = '9d8faa17ac5c7d86dbd2c5db147d699112d35f45';
+const commit = '4469a104ae08619ac5dbc9d8609cdc089c67ba7a';
 const hash = b => createHash('sha256').update(b).digest('hex');
-const ids = ['workspaces', 'nested-bookmarks', 'side-folder', 'archive-browser', 'dd-search', 'image-tools', 'pdf-tools', 'batch-rename', 'desktop-organizer', 'floating-window'];
+const ids = ['workspaces', 'nested-bookmarks', 'file-mind-map', 'side-folder', 'archive-browser', 'dd-search', 'image-tools', 'pdf-tools', 'batch-rename', 'space-management', 'disk-cleaner', 'app-uninstaller', 'desktop-organizer', 'floating-window'];
 const screenshots = [];
 for (const id of ids) {
   const source = `assets-orig/screenshots-v2/zh/${id}.png`;

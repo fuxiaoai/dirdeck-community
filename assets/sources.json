@@ -1,6 +1,6 @@
 {
   "sourceRepository": "https://github.com/fuxiaoai/dirdeck-web",
-  "sourceCommit": "9d8faa17ac5c7d86dbd2c5db147d699112d35f45",
+  "sourceCommit": "4469a104ae08619ac5dbc9d8609cdc089c67ba7a",
   "screenshots": [
     {
       "id": "workspaces",
@@ -12,9 +12,16 @@
     {
       "id": "nested-bookmarks",
       "source": "assets-orig/screenshots-v2/zh/nested-bookmarks.png",
-      "sourceSha256": "0aec91c48b3823b145aacf13f7bbea0886a29c38df81bd4146df32a7e8bdaacb",
+      "sourceSha256": "8582a41b319fb5a860cafd27dae24e94ac3fd34579516e573b8ad8888e29e3b7",
       "output": "assets/screenshots/nested-bookmarks.webp",
-      "outputSha256": "37dfc843e3b288c908d9db8ebd005b537633e8a19c612f22adc27445fc65366b"
+      "outputSha256": "a204398ee0ddf7bf8809c3fdc63bea12a98280d786ac0327e7bac974be0026fe"
+    },
+    {
+      "id": "file-mind-map",
+      "source": "assets-orig/screenshots-v2/zh/file-mind-map.png",
+      "sourceSha256": "b12474245eb2f57edeea55b59d21bb13476c2f19fe46f0a3d2c224517ca76bb4",
+      "output": "assets/screenshots/file-mind-map.webp",
+      "outputSha256": "f19942ea0f6ef45d62c6478a1c3f210ea2ca650f638e6c61572c00f43464ff58"
     },
     {
       "id": "side-folder",
@@ -26,16 +33,16 @@
     {
       "id": "archive-browser",
       "source": "assets-orig/screenshots-v2/zh/archive-browser.png",
-      "sourceSha256": "ad6b91cdea19ce01919aa141d65742b26023e8c3286e216bc4dc363db73acff5",
+      "sourceSha256": "f308ce398c6e603afd8fd2244f83c12ede307e247ee96a71b1413c39a8bf8c20",
       "output": "assets/screenshots/archive-browser.webp",
-      "outputSha256": "3ab8d662eaa70576385ebbf73855200a4e19c2ea0f7d99fe50d5485a7e71e157"
+      "outputSha256": "a4a5ec40b1dea9531b0228010cc604bc18ed9a2817e21bc7e0f3fd3eb15b889e"
     },
     {
       "id": "dd-search",
       "source": "assets-orig/screenshots-v2/zh/dd-search.png",
-      "sourceSha256": "b55bc33fa33f38f7fa6c492714ef4b4f4b2d6c31018c12ddfaf506a06a3e1fd7",
+      "sourceSha256": "6900a903a846ec1b57ad2b5fee0ce80461e4b4f9b9e92e8147dbdf94d8979def",
       "output": "assets/screenshots/dd-search.webp",
-      "outputSha256": "59d8019c686c1b84882174b14363e083af1f8f6dc5a21deb33bda57c1098d726"
+      "outputSha256": "fafcd7b6de361e7be0c95aa93f869e76ae2213211b6610e70ab84dd20d3eaa0a"
     },
     {
       "id": "image-tools",
@@ -57,6 +64,27 @@
       "sourceSha256": "c3d11658e854e89f3dc9be7b812eae8a9f6b0ed12c70547b553111d71b9de7a0",
       "output": "assets/screenshots/batch-rename.webp",
       "outputSha256": "93e4af4faf145c2a480b26dea6c039ee817af10ab58cab4955842cff8d3179f9"
+    },
+    {
+      "id": "space-management",
+      "source": "assets-orig/screenshots-v2/zh/space-management.png",
+      "sourceSha256": "4cac939002d51c2fead63417dcc4402a47809f66324be7b735317ea6744efae9",
+      "output": "assets/screenshots/space-management.webp",
+      "outputSha256": "3d3d3c576a61199540712338206a44d72e221b4ec734e4c45163e2e52dcf954c"
+    },
+    {
+      "id": "disk-cleaner",
+      "source": "assets-orig/screenshots-v2/zh/disk-cleaner.png",
+      "sourceSha256": "da8b68f4ccca370a4558f9d8314d37d6e4c991f7e2765cc35041eadcb92169e5",
+      "output": "assets/screenshots/disk-cleaner.webp",
+      "outputSha256": "27d8b836275912ddb2b96a8678463d1c21d32b4b2af31cecf3a41c27cc45df92"
+    },
+    {
+      "id": "app-uninstaller",
+      "source": "assets-orig/screenshots-v2/zh/app-uninstaller.png",
+      "sourceSha256": "9a07a3b3ba9b4f454e65c3a7f7acdcb6434e464c28c0329df15cd4ce9ba81db2",
+      "output": "assets/screenshots/app-uninstaller.webp",
+      "outputSha256": "7e59bb84d68347b315ea2abc1efb9d092e81a065e5e29f91c15784f758479b88"
     },
     {
       "id": "desktop-organizer",
