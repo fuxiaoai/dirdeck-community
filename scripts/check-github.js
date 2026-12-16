@@ -8,7 +8,11 @@ async page => {
   await page.goto(url);
   await page.locator('article.markdown-body').waitFor();
   const group = page.locator('article img[alt*="微信"],article img[alt*="WeChat"]');
-  await group.scrollIntoViewIfNeeded();
+  await page.locator('article a[href="#wechat"]').click();
+  await page.waitForFunction(() => {
+   const rect = document.querySelector('article img[alt*="微信"],article img[alt*="WeChat"]').getBoundingClientRect();
+   return rect.top >= 0 && rect.bottom <= innerHeight;
+  });
   await page.waitForFunction(() => document.querySelector('article img[alt*="微信"],article img[alt*="WeChat"]')?.naturalWidth > 180);
   await group.screenshot({path:`/tmp/dirdeck-community-qr-${lang}.png`});
   for (const theme of ['light','dark']) {
