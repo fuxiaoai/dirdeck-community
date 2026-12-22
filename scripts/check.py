@@ -20,7 +20,7 @@ for page in pages:
     # Reserve 32 KB for the website-hosted invitation.
     assert sum((root / p).stat().st_size for p in images) + 32_000 < 2_000_000, page
     prefix = 'https://dirdeck.com/' + ('en/' if page == pages[1] else '')
-    for path in ['changelog/#v2-3', 'direct/', 'support/#wechat']:
+    for path in ['changelog/#v2-4', 'benchmarks/', 'direct/', 'support/#wechat']:
         assert prefix + path in text, (page, path)
     for shot in ['disk-cleaner', 'space-management', 'app-uninstaller', 'file-mind-map']:
         assert f'assets/screenshots/{shot}.webp' in images

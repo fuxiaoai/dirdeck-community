@@ -5,6 +5,8 @@ DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开�
 <p>
   <a href="https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12"><strong>前往 Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/">探索官网</a> ·
+  <a href="https://dirdeck.com/benchmarks/">性能实测</a> ·
+  <a href="https://dirdeck.com/guide/">使用说明</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a> ·
   <a href="#wechat">微信用户交流群</a>
 </p>
@@ -12,13 +14,15 @@ DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开�
 
 ![DirDeck 工作区：项目、素材与交付目录并排打开，标签页和收藏栏留住常用位置](assets/screenshots/workspaces.webp)
 
-## DirDeck 2.3 有哪些新用法？
+## DirDeck 2.4 有哪些新升级？（商店版与官网版已同步上架）
 
-- **合并 PDF 前先核对页序。** 左边看每份文件的封面和页数，上下拖动调换顺序，右边同步预览合并结果。也可以切回单份文件逐页检查。
-- **对照清单整理文件。** 打开「窗口 → 窗口置顶」，切到其他应用时，DirDeck 还留在前面。
-- **把要发的附件放在一起。** 拖进文件浮窗后可以整组锁定。选中一份按空格预览，双击打开。
+- **闪电搜索大幅提速且前台零阻塞。** 百万文件精准查找仅 3.2 ms（比 macOS Spotlight 原生检索快约 18 倍），后台同步更新索引时查询仅 1.5 ms，彻底告别转圈等待。
+- **全新信息流与瀑布流视图。** 5,000 张图片连续滚动响应 0.62 ms 且零卡顿，内存比传统图标视图省约 33%，刷素材和挑片像刷相册一样顺滑。
+- **文件脑图跨目录连线与缩放快捷键。** 支持跨文件夹建立节点连线和简短备注；新增 `⌘=` / `⌘-` / `⌘0` 与滚轮缩放图标和缩略图。
+- **大目录 ZIP64 打包与单文件提取。** 256 MB 视频打包仅 0.13 秒（比系统压缩快约 30 倍），大型压缩包免解压 15.3 ms 直开预览或单文件提取。
+- **对比 Apple 访达切换快 2–3 倍。** 标签页切换 42.8 ms（访达 127.1 ms），目录前进/后退 143.6 ms（访达 290.2 ms），日常常驻内存约 129 MiB。
 
-[查看 2.3 完整更新日志 →](https://dirdeck.com/changelog/#v2-3)
+[查看 2.4 完整更新日志（26 项升级）→](https://dirdeck.com/changelog/#v2-4) · [查看同机性能实测对比 →](https://dirdeck.com/benchmarks/) · [查看对比 Apple 访达 →](https://dirdeck.com/compare/dirdeck-vs-finder/)
 
 ## 从找文件到整理磁盘
 
@@ -134,7 +138,7 @@ macOS 15 及以上。首次使用可体验 7 天全部功能，试用本身不�
 
 想让文件夹默认用 DirDeck 打开？在支持的 Mac 上使用 macOS 26 或以上系统，可安装[官网预览版](https://dirdeck.com/direct/)，沿用同一台 Mac 上有效的商店版年订阅或永久使用权。首次试用、购买和续订请用商店版。
 
-[官网](https://dirdeck.com/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
+[官网](https://dirdeck.com/) · [性能实测](https://dirdeck.com/benchmarks/) · [Mac 版 Everything 搜索](https://dirdeck.com/everything-for-mac/) · [压缩包免解压编辑](https://dirdeck.com/archive-manager-mac/) · [对比 Apple 访达](https://dirdeck.com/compare/dirdeck-vs-finder/) · [使用说明](https://dirdeck.com/guide/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
 
 <a id="wechat"></a>
 

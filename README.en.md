@@ -5,6 +5,8 @@ DirDeck is a file manager for Mac. Open project and delivery folders side by sid
 <p>
   <a href="https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12"><strong>View on the Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/en/">Explore the website</a> ·
+  <a href="https://dirdeck.com/en/benchmarks/">Benchmarks</a> ·
+  <a href="https://dirdeck.com/en/guide/">User Guide</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">Feedback & ideas</a> ·
   <a href="#wechat">WeChat group</a>
 </p>
@@ -12,13 +14,15 @@ DirDeck is a file manager for Mac. Open project and delivery folders side by sid
 
 ![DirDeck workspace with project, source and delivery folders side by side, plus tabs and favorites](assets/screenshots/workspaces.webp)
 
-## What's new in DirDeck 2.3?
+## What's new in DirDeck 2.4? (Live on Mac App Store & Website Edition)
 
-- **Check the page order before merging PDFs.** See each file’s cover and page count on the left. Drag the files into order and watch the combined preview update on the right. Switch back to a single file to check individual pages.
-- **Keep DirDeck above other windows.** Choose **Window → Keep on Top** to keep DirDeck in front while working in another app.
-- **Gather attachments in Floating Files.** Drag in a group and lock it in one go. Select a file and press Space to preview it, or double-click to open it.
+- **Multi-fold faster Lightning Search with zero blocking.** 1M-file exact lookup takes 3.2 ms (~18× faster than native macOS Spotlight at 59.4 ms), and queries during live index sync finish in 1.5 ms with no spinner.
+- **Brand-new Feed and Waterfall views.** Scroll 5,000 photos at 0.62 ms with zero stalls and ~33% less RAM than traditional Icon view.
+- **Cross-folder File Mind Map links & zoom shortcuts.** Connect files across directories with short notes, and zoom thumbnails smoothly with `⌘=` / `⌘-` / `⌘0` or scroll wheel.
+- **ZIP64 large-folder packing & single-file extraction.** Zipping 256 MB of video takes 0.13 s (~30× faster than macOS `ditto` at 3.84 s), and tail-entry ZIP64 preview opens in 15.3 ms without unpacking.
+- **2–3× faster switching than Apple Finder.** Tab switching runs in 42.8 ms (vs. Finder 127.1 ms) and Back/Forward in 143.6 ms (vs. Finder 290.2 ms), with ~129 MiB steady RAM.
 
-[Read the full 2.3 release notes →](https://dirdeck.com/en/changelog/#v2-3)
+[Read the full 2.4 release notes (26 upgrades) →](https://dirdeck.com/en/changelog/#v2-4) · [See verified speed benchmarks →](https://dirdeck.com/en/benchmarks/) · [DirDeck vs. Apple Finder →](https://dirdeck.com/en/compare/dirdeck-vs-finder/)
 
 ## From finding a file to freeing up space
 
@@ -134,7 +138,7 @@ Requires macOS 15 or later. Try all features free for 7 days; the trial itself d
 
 Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, the [Website Edition preview](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
 
-[Website](https://dirdeck.com/en/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
+[Website](https://dirdeck.com/en/) · [Speed Benchmarks](https://dirdeck.com/en/benchmarks/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [DirDeck vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
 
 <a id="wechat"></a>
 
