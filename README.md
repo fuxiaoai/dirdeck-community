@@ -14,15 +14,15 @@ DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开�
 
 ![DirDeck 工作区：项目、素材与交付目录并排打开，标签页和收藏栏留住常用位置](assets/screenshots/workspaces.webp)
 
-## DirDeck 2.4 有哪些新升级？（商店版与官网版已同步上架）
+## DirDeck 2.4 可以这样用
 
-- **闪电搜索大幅提速且前台零阻塞。** 百万文件精准查找仅 3.2 ms（比 macOS Spotlight 原生检索快约 18 倍），后台同步更新索引时查询仅 1.5 ms，彻底告别转圈等待。
-- **全新信息流与瀑布流视图。** 5,000 张图片连续滚动响应 0.62 ms 且零卡顿，内存比传统图标视图省约 33%，刷素材和挑片像刷相册一样顺滑。
-- **文件脑图跨目录连线与缩放快捷键。** 支持跨文件夹建立节点连线和简短备注；新增 `⌘=` / `⌘-` / `⌘0` 与滚轮缩放图标和缩略图。
-- **大目录 ZIP64 打包与单文件提取。** 256 MB 视频打包仅 0.13 秒（比系统压缩快约 30 倍），大型压缩包免解压 15.3 ms 直开预览或单文件提取。
-- **对比 Apple 访达切换快 2–3 倍。** 标签页切换 42.8 ms（访达 127.1 ms），目录前进/后退 143.6 ms（访达 290.2 ms），日常常驻内存约 129 MiB。
+- **从上千张照片里挑片。** 切到信息流或瀑布流，放大缩略图，选中一张按空格看细节。
+- **把项目里的文件串起来。** 在文件导图上给不同文件夹里的合同和交付稿连线，写下对应关系。两份文件都留在原处。
+- **只取压缩包里的一个文件。** 打开大型 ZIP64 压缩包，预览要找的那一份，再把它拖到交付目录。
 
-[查看 2.4 完整更新日志（26 项升级）→](https://dirdeck.com/changelog/#v2-4) · [查看同机性能实测对比 →](https://dirdeck.com/benchmarks/) · [查看对比 Apple 访达 →](https://dirdeck.com/compare/dirdeck-vs-finder/)
+在一台配备 M4 Pro 和 48 GB 内存的 Mac 上，闪电搜索从已建立索引的 100 万个文件中精确查找文件名，耗时中位数为 3.2 毫秒。首次建立索引的时间另计。
+
+[查看同机实测与对比](https://dirdeck.com/benchmarks/) · [查看 2.4 更新日志](https://dirdeck.com/changelog/#v2-4)
 
 ## 从找文件到整理磁盘
 
@@ -40,7 +40,7 @@ DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开�
 
 ![多级收藏夹、标签页和并排打开的文件夹](assets/screenshots/nested-bookmarks.webp)
 
-**不记得文件藏在哪一层？** 用「文件夹透视」把各级子文件夹里的文件放在一起筛选。想看清项目结构，就用「文件导图」展开分支，选中文件按空格预览。直接在图里重命名或移动文件，磁盘上的文件也会跟着变。
+**不记得文件藏在哪一层？** 用「文件夹透视」把各级子文件夹里的文件放在一起筛选。想看清目录结构，就在「文件导图」里展开分支，选中文件按空格预览。连线只标记关系，**移动或改名会改变磁盘上的文件**。[用文件导图整理项目 →](https://dirdeck.com/guide/mind-map/)
 
 ![文件导图展开项目目录，沿分支查看子文件夹和文件](assets/screenshots/file-mind-map.webp)
 
@@ -62,17 +62,17 @@ DirDeck 是一款 Mac 文件管理工具。把项目和交付目录并排打开�
 
 ![浏览压缩包中的目录与文件，并在包内使用编辑和文件操作](assets/screenshots/archive-browser.webp)
 
-创建 ZIP、7Z 或 TAR，读取与提取 RAR；只需要一部分内容，也能选中后另存为新压缩包。**写入、加密与分卷能力取决于格式和文件状态**，只读格式仍可浏览和提取。
+选中一部分文件就能打包成 ZIP、7Z 或 TAR，这三种格式在可写时也能直接修改。**RAR 只读**，可以浏览、预览和提取。加密和分卷选项因格式而异。[查看修改压缩包的步骤 →](https://dirdeck.com/articles/edit-zip-7z-without-extracting-mac/)
 
 <a id="search"></a>
 
 ## 记得一点线索，就能开始找
 
-闪电搜索按文件名、路径和筛选条件查找文件，也支持常用的 Everything 搜索语法。搜到后直接预览、复制、移动或打开，不用先跳回原目录。
+闪电搜索按文件名、路径和筛选条件查找文件，也支持常用的 Everything 搜索语法。搜到后直接预览、复制、移动或打开，不用先跳回原目录。搜索正文时，结果会陆续出现。
 
 ![闪电搜索浮窗中的查询条件、类型筛选和文件结果](assets/screenshots/dd-search.webp)
 
-先授权需要搜索的位置并建立索引。外接盘可在设备菜单中加入搜索，查询时保持连接；正文内容搜索逐步返回结果。搜索范围取决于访问授权。[查看搜索与权限说明 →](https://dirdeck.com/support/#faq)
+**找不到外接硬盘里的文件？** 连接硬盘，在「设置 → 闪电搜索 → 搜索范围」加入要搜的文件夹，按提示授权，确认它不在排除项里。建立索引期间，可以先在当前窗格内搜索。[设置搜索范围与筛选条件 →](https://dirdeck.com/guide/search-files/)
 
 <a id="tools"></a>
 
@@ -138,17 +138,13 @@ macOS 15 及以上。首次使用可体验 7 天全部功能，试用本身不�
 
 想让文件夹默认用 DirDeck 打开？在支持的 Mac 上使用 macOS 26 或以上系统，可安装[官网预览版](https://dirdeck.com/direct/)，沿用同一台 Mac 上有效的商店版年订阅或永久使用权。首次试用、购买和续订请用商店版。
 
-[官网](https://dirdeck.com/) · [性能实测](https://dirdeck.com/benchmarks/) · [Mac 版 Everything 搜索](https://dirdeck.com/everything-for-mac/) · [压缩包免解压编辑](https://dirdeck.com/archive-manager-mac/) · [对比 Apple 访达](https://dirdeck.com/compare/dirdeck-vs-finder/) · [使用说明](https://dirdeck.com/guide/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
+[官网](https://dirdeck.com/) · [Mac 版 Everything 搜索](https://dirdeck.com/everything-for-mac/) · [压缩包免解压编辑](https://dirdeck.com/archive-manager-mac/) · [对比 Apple 访达](https://dirdeck.com/compare/dirdeck-vs-finder/) · [使用说明](https://dirdeck.com/guide/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
 
 <a id="wechat"></a>
 
 ## DirDeck 微信用户交流群
 
-用微信扫码进群，聊聊你平时怎么整理文件，也可以直接问用法。
-
-<a href="https://dirdeck.com/support/#wechat"><img src="https://dirdeck.com/wechat-group.png" width="236" height="236" alt="DirDeck 微信用户交流群二维码"></a>
-
-群码定期失效。扫码失败时，请[查看官网群码](https://dirdeck.com/support/#wechat)或[发邮件索取邀请](mailto:fxapps@163.com)。
+想进群交流用法，可以[查看官网的进群方式](https://dirdeck.com/support/#wechat)。如果邀请已过期，请[发邮件索取新邀请](mailto:fxapps@163.com)。
 
 ## 一起把日常文件工作变顺手
 

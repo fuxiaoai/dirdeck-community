@@ -7,14 +7,15 @@ async page => {
   const url=lang==='zh'?`https://github.com/fuxiaoai/dirdeck-community/tree/${ref}`:`https://github.com/fuxiaoai/dirdeck-community/blob/${ref}/README.en.md`;
   await page.goto(url);
   await page.locator('article.markdown-body').waitFor();
-  const group = page.locator('article img[alt*="微信"],article img[alt*="WeChat"]');
+  const support = 'https://dirdeck.com/' + (lang==='zh'?'':'en/') + 'support/#wechat';
+  const group = page.locator(`article a[href="${support}"]`);
+  await group.waitFor();
   await page.locator('article a[href="#wechat"]').click();
-  await page.waitForFunction(() => {
-   const rect = document.querySelector('article img[alt*="微信"],article img[alt*="WeChat"]').getBoundingClientRect();
-   return rect.top >= 0 && rect.bottom <= innerHeight;
-  });
-  await page.waitForFunction(() => document.querySelector('article img[alt*="微信"],article img[alt*="WeChat"]')?.naturalWidth > 180);
-  await group.screenshot({path:`/tmp/dirdeck-community-qr-${lang}.png`});
+  await page.waitForFunction(href => {
+   const rect = document.querySelector(`article a[href="${href}"]`).getBoundingClientRect();
+   return location.hash==='#wechat' && rect.top >= 0 && rect.bottom <= innerHeight;
+  },support);
+  if (!await group.locator('..').locator('a[href="mailto:fxapps@163.com"]').count()) throw Error('Missing WeChat invitation email');
   for (const theme of ['light','dark']) {
    await page.emulateMedia({colorScheme:theme});
    // Apply GitHub's own native theme selector for a signed-out render audit.
@@ -25,7 +26,7 @@ async page => {
     await article.scrollIntoViewIfNeeded();
     await page.waitForFunction(()=>{
      const images=[...document.querySelectorAll('article img')];
-     return images.length===16 && images.every(i=>i.complete&&i.naturalWidth>0&&i.getClientRects().length>0);
+     return images.length===15 && images.every(i=>i.complete&&i.naturalWidth>0&&i.getClientRects().length>0);
     });
     const facts=await article.evaluate(el=>({
      overflow:el.scrollWidth>el.clientWidth+1,
