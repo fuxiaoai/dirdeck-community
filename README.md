@@ -1,6 +1,8 @@
 # <img src="assets/icon.png" width="40" height="40" align="absmiddle" alt="DirDeck 图标"> 重新定义 Mac 文件管理 <sup><sub>简体中文 · [English](README.en.md)</sub></sup>
 
-**DirDeck 是新一代 Mac 文件管理器。** 从挑选素材到交付归档，一站式文件工作台集 [24 项能力](#features)于一身，无需额外安装插件。
+**DirDeck 是一款 Mac 文件管理器。** 把素材库和交付目录并排打开，从找图、预览到改名、打包，[24 项内置工具](#features)都能直接用。
+
+**[DirDeck 2.5 已提交 Mac App Store 审核](#whats-new)**，官网当前提供 [2.4（200）](https://dirdeck.com/direct/)。
 
 「封面还是用上周那张雪景吧。」交稿前收到客户这句话，你记得画面，却忘了文件名。左边开素材库，在瀑布流里找到原图，按空格确认。拖到右边的交付目录，加上水印，和 PDF 一起打成 ZIP。
 
@@ -9,12 +11,27 @@
   <a href="https://dirdeck.com/">探索官网</a> ·
   <a href="https://dirdeck.com/benchmarks/">性能实测</a> ·
   <a href="https://dirdeck.com/guide/">使用说明</a> ·
+  <a href="https://dirdeck.com/plugins/">插件市场</a> ·
+  <a href="https://dirdeck.com/plugins/docs/">插件开发文档</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a> ·
   <a href="#wechat">微信用户交流群</a>
 </p>
 <p><sub>macOS 15 及以上 · 7 天全功能试用 · 无需注册 DirDeck 账号</sub></p>
 
 ![DirDeck 工作区：项目、素材与交付目录并排打开，标签页和收藏栏留住常用位置](assets/screenshots/workspaces.webp)
+
+<a id="whats-new"></a>
+
+## 2.5 有哪些变化？（审核中）
+
+- **甩一甩。** 拖着照片轻晃鼠标，松手放进暂存架，或用隔空投送发给同事。经常发图的话，也可以把裁剪和压缩放到鼠标旁边。
+- **跨设备传输。** 手机和 Mac 连上同一 Wi-Fi，扫码就能互传文件和文字。把整个文件夹拖到侧边栏的「跨设备传输」，对方可以在浏览器里挑选要下载的文件。
+- **一键分屏。** 在「设置 → 分屏」选好常用布局并开启工具栏按钮。点一下，左边继续看原片，右边直接打开指定的交付目录。
+- **悬浮玻璃侧边栏。** 圆角、阴影和颜色都可以自己调，也能保留贴边的样式。
+- **开放能力。** 你可以让这台 Mac 上的 AI 助手找文件、查看压缩包目录，也可以把私人文件夹排除在外。需要在设置里主动开启。
+- **[自定义插件](#plugins)。** 官网版可以安装插件，右键比对两个文件夹，或导出交付清单。
+
+[查看完整的 2.5 更新日志 →](https://dirdeck.com/changelog/#v2-5)
 
 <a id="features"></a>
 
@@ -28,7 +45,7 @@
 | 工具与连接 | [自定义右键菜单](#connect) · [终端与编辑器](#connect) · [文件夹同步](#connect) · [网络文件管理](#connect) |
 | 腾空间 | [磁盘清理](#storage) · [空间管理](#storage) · [空间分析](#storage) · [软件卸载](#storage) |
 
-[查看 2.4 更新日志](https://dirdeck.com/changelog/#v2-4) · [了解官网版 2.5 预览中的可选插件](#plugins)
+[查看 2.4 更新日志](https://dirdeck.com/changelog/#v2-4)
 
 <a id="browse"></a>
 
@@ -142,13 +159,17 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 <a id="plugins"></a>
 
-## 可选的自定义插件 · 官网版 2.5 预览
+## 在官网版 2.5 里使用自定义插件
 
-**自定义插件仅供官网版 2.5 预览用户使用，当前商店版 2.4 不包含此功能。** 上面的 24 项能力都可以独立使用。
+**自定义插件仅限官网版 2.5，商店版不支持，当前可下载的官网版 2.4 也不包含这项功能。** 可以先到[插件市场](https://dirdeck.com/plugins/)看看有哪些工具。
+
+在官网版 2.5 的「设置 → 高级功能」里开启「自定义插件」，点「发现」，先看效果和所需权限，再决定是否安装。选中文件，右键打开「文件工具箱」，就能看到适合这些文件的插件操作。
 
 交稿前，想核对同事拷走的文件是否齐全？用「文件夹差异对比」插件查看两个目录间缺少、多出或改过的文件，再用「目录结构与清单」插件导出带文件大小的交付清单。
 
-团队有自己的交付规范，也可以参考 [DirDeck 插件 SDK 与开源示例](https://github.com/fuxiaoai/dirdeck-plugins)，用 JavaScript 编写本地插件，按团队要求定制清单。
+团队有固定的清单格式？参考[插件开发文档](https://dirdeck.com/plugins/docs/)和 [DirDeck 插件 SDK 与开源示例](https://github.com/fuxiaoai/dirdeck-plugins)，用 JavaScript 编写本地插件，直接从本机导入。
+
+[反馈插件问题](https://github.com/fuxiaoai/dirdeck-plugins/issues) · [反馈 DirDeck 应用问题](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose)
 
 ## 从下一份文件开始
 

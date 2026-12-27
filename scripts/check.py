@@ -25,10 +25,19 @@ for page in pages:
     store = 'https://apps.apple.com/' + ('cn/' if page == pages[0] else '') + 'app/dirdeck/id6794571378?mt=12'
     assert text.count(store) == 2, page
     assert 'https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12' in text, page
-    for path in ['changelog/#v2-4', 'benchmarks/', 'direct/']:
+    for path in ['changelog/#v2-4', 'benchmarks/', 'direct/', 'guide/']:
         assert prefix + path in text, (page, path)
     catalog = text.split('<a id="features"></a>', 1)
-    assert len(catalog) == 2 and '24' in catalog[0] and '2.5' not in catalog[0], page
+    assert len(catalog) == 2 and '24' in catalog[0], page
+    zh = page == pages[0]
+    intro, updates = catalog[0].split('<a id="whats-new"></a>')
+    assert (('2.5 已提交 Mac App Store 审核' in intro and '2.4（200）' in intro) if zh
+            else ('2.5 has been submitted for Mac App Store review' in intro and '2.4 (200)' in intro)), page
+    assert f']({prefix}changelog/#v2-5)' in updates and '](#plugins)' in updates, page
+    expected = (['甩一甩', '跨设备传输', '一键分屏', '悬浮玻璃', '开放能力'] if zh else
+                ['Shake Drop', 'Cross-Device Transfer', 'One-Click Split', 'floating glass', 'Open Capabilities'])
+    assert all(feature in updates for feature in expected), page
+    assert '2.4' in catalog[1].split('|', 1)[0], page
     rows = [re.findall(r'\[([^\]]+)\]\(#([\w-]+)\)', row)
             for row in catalog[1].split('\n<a id="', 1)[0].splitlines() if row.startswith('| ')]
     rows = [row for row in rows if row]
@@ -38,7 +47,13 @@ for page in pages:
     assert 'plugins' not in feature_targets[-1], page
     preview = text.split('<a id="plugins"></a>', 1)[1].split('\n## ', 2)[1]
     sdk = 'https://github.com/fuxiaoai/dirdeck-plugins' + ('/blob/main/README.en.md' if page == pages[1] else '')
-    assert all(term in preview for term in ['2.5', '2.4', 'SDK', f']({sdk})']), page
+    assert all(term in preview for term in ['2.5', '2.4', 'SDK', f']({sdk})',
+        '](https://github.com/fuxiaoai/dirdeck-plugins/issues)']), page
+    for path in ('plugins/', 'plugins/docs/'):
+        url = prefix + path
+        assert f']({url})' in preview and f'href="{url}"' in intro, (page, url)
+    assert ('商店版不支持' if zh else 'The Mac App Store Edition does not support') in preview, page
+    assert 'https://github.com/fuxiaoai/dirdeck-community/issues/new/choose' in intro, page
     sections = {
         'mind-map': 'guide/mind-map/',
         'search': 'guide/search-files/',
@@ -81,4 +96,4 @@ for asset in manifest['screenshots']:
     assert hashlib.sha256(data).hexdigest() == asset['outputSha256'], asset['output']
 assert '应用源代码' in pages[0].read_text()
 assert "does not contain the application's source code" in pages[1].read_text()
-print('PASS: 24 built-in tools, separate plugin preview, bilingual anchors, links, image parity, <2 MB/page, publication boundaries and asset hashes')
+print('PASS: 2.5 review and 2.4 availability, 24 built-in tools, Website Edition plugin links, bilingual anchors, links, image parity, <2 MB/page, publication boundaries and asset hashes')
