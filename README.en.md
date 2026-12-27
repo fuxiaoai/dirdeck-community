@@ -1,6 +1,8 @@
 # <img src="assets/icon.png" width="40" height="40" align="absmiddle" alt="DirDeck icon"> Mac file management. Redefined. <sup><sub>[简体中文](README.md) · English</sub></sup>
 
-**DirDeck is a next-generation file manager for Mac.** One workspace brings together [24 built-in tools](#features), with no extra plugins to install.
+**DirDeck is a file manager for Mac.** Open your source and delivery folders side by side. Use [24 built-in tools](#features) to find a photo, preview it, rename it and pack it into a ZIP.
+
+**[DirDeck 2.5 has been submitted for Mac App Store review](#whats-new).** The current website download is [2.4 (200)](https://dirdeck.com/en/direct/).
 
 “Can we go back to last week’s snow photo for the cover?” You remember the shot but can’t recall its name. Browse the photos in Waterfall view on the left, press Space to check the shot, then drag it into the delivery folder on the right. Add a watermark and zip it up with the PDF.
 
@@ -12,9 +14,27 @@
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">Feedback & ideas</a> ·
   <a href="#wechat">WeChat group</a>
 </p>
+<p>
+  <a href="https://dirdeck.com/en/plugins/">Plugin Marketplace</a> ·
+  <a href="https://dirdeck.com/en/plugins/docs/">Developer Docs</a> ·
+  <a href="https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md">Open-source plugins</a>
+</p>
 <p><sub>macOS 15 or later · 7-day full-feature trial · No DirDeck account required</sub></p>
 
 ![DirDeck workspace with project, source and delivery folders side by side, plus tabs and favorites](assets/screenshots/workspaces.webp)
+
+<a id="whats-new"></a>
+
+## What’s new in 2.5 (in review)
+
+- **Shake Drop.** Shake the pointer while dragging a photo, then drop it on the Staging Shelf or send it via AirDrop. You can put cropping and compression within reach, too.
+- **Cross-Device Transfer.** Connect your phone and Mac to the same Wi-Fi and scan a code to send files and text both ways. Drag a folder to Cross-Device Transfer in the sidebar so the recipient can pick files to download in a browser.
+- **One-Click Split.** Choose a layout in Settings → Split View and enable its toolbar button. One click keeps the originals on the left and opens your delivery folder on the right.
+- **A floating glass sidebar.** Adjust the corners, shadow and color, or keep the sidebar flush with the window.
+- **Open Capabilities.** Turn this on in Settings to let an AI assistant on your Mac search for files and list archive contents. You can exclude private folders.
+- **[Custom plugins](#plugins).** The Website Edition lets you install tools to compare folders and export a delivery checklist.
+
+[Read the full 2.5 release notes →](https://dirdeck.com/en/changelog/#v2-5)
 
 <a id="features"></a>
 
@@ -28,7 +48,7 @@
 | Connect tools and servers | [Custom context menus](#connect) · [Terminals and editors](#connect) · [Folder Sync](#connect) · [Network files](#connect) |
 | Free up space | [Disk Cleaner](#storage) · [Space Management](#storage) · [Space Analyzer](#storage) · [App Uninstaller](#storage) |
 
-[Read the 2.4 release notes](https://dirdeck.com/en/changelog/#v2-4) · [Explore optional plugins in the Website Edition 2.5 preview](#plugins)
+[Read the 2.4 release notes](https://dirdeck.com/en/changelog/#v2-4)
 
 <sub>The screenshots below show the Chinese interface.</sub>
 
@@ -144,13 +164,17 @@ Collect files across windows in **File Transit**, then drag a group out when you
 
 <a id="plugins"></a>
 
-## Optional custom plugins · Website Edition 2.5 preview
+## Using custom plugins in Website Edition 2.5
 
-**Custom plugins are exclusive to the Website Edition 2.5 preview. The current Mac App Store release (2.4) does not support them.** All 24 tools above work without plugins.
+**The Mac App Store Edition does not support custom plugins. They require Website Edition 2.5 and are unavailable in the current 2.4 download.** You can already browse the [Plugin Marketplace](https://dirdeck.com/en/plugins/).
+
+In Website Edition 2.5, open Settings → Advanced Features, turn on Custom Plugins and select Discover. Preview each tool and review the permissions it requests before installing. Right-click your files and open File Toolbox to see which plugins work with your selection.
 
 Did your teammate get every file? Use the Folder Diff plugin to spot missing, extra or changed files, then export a delivery list with file sizes using Folder Tree & List.
 
-If your team needs a specific report format, use the [DirDeck plugin SDK and open-source examples](https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md) to build your own local plugin in JavaScript.
+If your team needs a specific report format, use the [plugin docs](https://dirdeck.com/en/plugins/docs/) and [DirDeck plugin SDK and open-source examples](https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md) to build your own JavaScript plugin and install it locally.
+
+[Report an app or plugin issue](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose) · [Suggest a plugin](https://github.com/fuxiaoai/dirdeck-plugins/issues/new?template=submit-plugin.yml)
 
 ## Start with your next file
 
