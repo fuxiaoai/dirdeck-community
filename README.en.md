@@ -3,7 +3,7 @@
 DirDeck is a file manager for Mac. Open project and delivery folders side by side, press Space to read documents inside an archive, or put a stack of PDFs in order before merging them. Find files, edit them and free up disk space in one app.
 
 <p>
-  <a href="https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12"><strong>View on the Mac App Store</strong></a> ·
+  <a href="https://apps.apple.com/app/dirdeck/id6794571378?mt=12"><strong>View on the Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/en/">Explore the website</a> ·
   <a href="https://dirdeck.com/en/benchmarks/">Benchmarks</a> ·
   <a href="https://dirdeck.com/en/guide/">User Guide</a> ·
@@ -14,15 +14,15 @@ DirDeck is a file manager for Mac. Open project and delivery folders side by sid
 
 ![DirDeck workspace with project, source and delivery folders side by side, plus tabs and favorites](assets/screenshots/workspaces.webp)
 
-## What's new in DirDeck 2.4? (Live on Mac App Store & Website Edition)
+## Three things to try in DirDeck 2.4
 
-- **Multi-fold faster Lightning Search with zero blocking.** 1M-file exact lookup takes 3.2 ms (~18× faster than native macOS Spotlight at 59.4 ms), and queries during live index sync finish in 1.5 ms with no spinner.
-- **Brand-new Feed and Waterfall views.** Scroll 5,000 photos at 0.62 ms with zero stalls and ~33% less RAM than traditional Icon view.
-- **Cross-folder File Mind Map links & zoom shortcuts.** Connect files across directories with short notes, and zoom thumbnails smoothly with `⌘=` / `⌘-` / `⌘0` or scroll wheel.
-- **ZIP64 large-folder packing & single-file extraction.** Zipping 256 MB of video takes 0.13 s (~30× faster than macOS `ditto` at 3.84 s), and tail-entry ZIP64 preview opens in 15.3 ms without unpacking.
-- **2–3× faster switching than Apple Finder.** Tab switching runs in 42.8 ms (vs. Finder 127.1 ms) and Back/Forward in 143.6 ms (vs. Finder 290.2 ms), with ~129 MiB steady RAM.
+- **Pick photos from a shoot.** Switch to Feed or Waterfall view, zoom in on the thumbnails, then press Space to check the details of a shot.
+- **Link a contract to its deliverables.** In File Mind Map, draw a connection between files in different folders and add a note. Both files stay where they are.
+- **Pull one file out of a large ZIP64 archive.** Preview the file to make sure you have the right one, then drag it into your delivery folder.
 
-[Read the full 2.4 release notes (26 upgrades) →](https://dirdeck.com/en/changelog/#v2-4) · [See verified speed benchmarks →](https://dirdeck.com/en/benchmarks/) · [DirDeck vs. Apple Finder →](https://dirdeck.com/en/compare/dirdeck-vs-finder/)
+On a Mac with an M4 Pro and 48 GB of memory, an exact filename lookup in Lightning Search took a median of 3.2 ms across one million indexed files. This excludes the time to build the index.
+
+[See the benchmark results](https://dirdeck.com/en/benchmarks/) · [Read the 2.4 release notes](https://dirdeck.com/en/changelog/#v2-4)
 
 ## From finding a file to freeing up space
 
@@ -40,7 +40,7 @@ Keep references, work in progress and delivery folders in separate tabs. Group t
 
 ![Nested favorites, tabs and folders open side by side](assets/screenshots/nested-bookmarks.webp)
 
-**Forgot which subfolder a file is in?** View files from all subfolders in one list and filter them together. To see how the project fits together, expand branches in File Mind Map and press Space to preview a file. Moving or renaming a file on the map changes it on disk, too.
+**Forgot which subfolder a file is in?** View files from all subfolders in one list and filter them together. For a view of the whole project, expand branches in File Mind Map and press Space to preview a file. Drawing a connection leaves files in place. **Moving or renaming a file changes it on disk.** [Organize a project in File Mind Map →](https://dirdeck.com/en/guide/mind-map/)
 
 ![Project folders and files expanded into branches in File Mind Map](assets/screenshots/file-mind-map.webp)
 
@@ -62,17 +62,17 @@ Received a whole archive but only need one photo? Browse inside and drag it out,
 
 ![Browsing an archive's folders and files with editing and file actions available inside](assets/screenshots/archive-browser.webp)
 
-Create ZIP, 7Z or TAR archives, and read or extract RAR. Export just the selected items as a new archive. **Writing, encryption and split volumes depend on the format and file state.** Read-only formats can still be browsed and extracted.
+Create a ZIP, 7Z or TAR archive from a selection, or edit files inside a writable archive in those formats. **RAR is read-only.** You can browse, preview and extract its contents. Encryption and split-volume options vary by format. [Learn how to edit an archive →](https://dirdeck.com/en/articles/edit-zip-7z-without-extracting-mac/)
 
 <a id="search"></a>
 
 ## A little clue is enough to start
 
-Lightning Search finds files by name, path and filters, with support for common Everything search syntax. Preview, copy, move or open a result directly, without navigating back to its folder.
+Lightning Search finds files by name, path and filters, with support for common Everything search syntax. Preview, copy, move or open a result directly, without navigating back to its folder. When you search file contents, results appear as matches turn up.
 
 ![A query, filters and results in the Lightning Search window](assets/screenshots/dd-search.webp)
 
-Authorize the locations you want to search and build the index first. Add an external drive from its device menu and keep it connected while searching. Content search returns results progressively; access permissions determine the search scope. [Read about search and permissions →](https://dirdeck.com/en/support/#faq)
+**Missing a file on an external drive?** Connect the drive, open Settings → Lightning Search and add the folder to your search locations. Grant access when prompted and check the exclusions. While the index builds, you can search the current pane. [Set up external drives and search filters →](https://dirdeck.com/en/guide/search-files/)
 
 <a id="tools"></a>
 
@@ -132,23 +132,19 @@ Import Finder favorites and keep using existing tags. Filter Recent items to sho
 
 ## Start with your next file
 
-**[View on the Mac App Store →](https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12)**
+**[View on the Mac App Store →](https://apps.apple.com/app/dirdeck/id6794571378?mt=12)** · [Mainland China storefront](https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12)
 
-Requires macOS 15 or later. Try all features free for 7 days; the trial itself does not charge you automatically. Afterward, choose annual or lifetime access. Annual access renews automatically; prices and purchase terms are shown in the App Store and purchase screen.
+Requires macOS 15 or later. Try all features free for 7 days; the trial ends without an automatic charge. Afterward, choose annual or lifetime access. Annual access renews automatically; prices and purchase terms are shown in the App Store and purchase screen.
 
 Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, the [Website Edition preview](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
 
-[Website](https://dirdeck.com/en/) · [Speed Benchmarks](https://dirdeck.com/en/benchmarks/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [DirDeck vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
+[Website](https://dirdeck.com/en/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [DirDeck vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
 
 <a id="wechat"></a>
 
 ## DirDeck WeChat group
 
-Scan with WeChat to ask questions and share how you organize your files.
-
-<a href="https://dirdeck.com/en/support/#wechat"><img src="https://dirdeck.com/wechat-group.png" width="236" height="236" alt="QR code for the DirDeck WeChat group"></a>
-
-Group invitations expire. If the code no longer works, [check the website](https://dirdeck.com/en/support/#wechat) or [email us for an invitation](mailto:fxapps@163.com).
+[Check the support page for a WeChat group invitation](https://dirdeck.com/en/support/#wechat). If the invitation has expired, [email us for a new one](mailto:fxapps@163.com).
 
 ## Help make everyday file work better
 

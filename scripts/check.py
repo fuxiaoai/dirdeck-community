@@ -13,15 +13,27 @@ for page in pages:
     anchor_sets.append(anchors)
     images = set(re.findall(r'(?:src|srcset)="([^"]+)"|!\[[^\]]*\]\(([^)]+)\)', text))
     images = {a or b for a, b in images}
-    qr = 'https://dirdeck.com/wechat-group.png'
-    assert qr in images and '#wechat' in text
-    images.remove(qr)
+    assert 'wechat-group.png' not in text, page
+    assert 'href="#wechat"' in text and 'wechat' in anchors, page
+    invite = text.split('<a id="wechat"></a>', 1)[1].split('\n## ', 2)[1]
+    assert 'mailto:fxapps@163.com' in invite, page
     assert len(images) == 15, (page, len(images))
-    # Reserve 32 KB for the website-hosted invitation.
-    assert sum((root / p).stat().st_size for p in images) + 32_000 < 2_000_000, page
+    assert sum((root / p).stat().st_size for p in images) < 2_000_000, page
     prefix = 'https://dirdeck.com/' + ('en/' if page == pages[1] else '')
-    for path in ['changelog/#v2-4', 'benchmarks/', 'direct/', 'support/#wechat']:
+    assert prefix + 'support/#wechat' in invite, page
+    store = 'https://apps.apple.com/' + ('cn/' if page == pages[0] else '') + 'app/dirdeck/id6794571378?mt=12'
+    assert text.count(store) == 2, page
+    assert 'https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12' in text, page
+    for path in ['changelog/#v2-4', 'benchmarks/', 'direct/']:
         assert prefix + path in text, (page, path)
+    sections = {
+        'browse': 'guide/mind-map/',
+        'search': 'guide/search-files/',
+        'archives': 'articles/edit-zip-7z-without-extracting-mac/',
+    }
+    for anchor, path in sections.items():
+        section = text.split(f'<a id="{anchor}"></a>', 1)[1].split('<a id="', 1)[0]
+        assert f']({prefix}{path})' in section, (page, anchor, path)
     for shot in ['disk-cleaner', 'space-management', 'app-uninstaller', 'file-mind-map']:
         assert f'assets/screenshots/{shot}.webp' in images
     for target in re.findall(r'\]\(([^)]+)\)|(?:href|src|srcset)="([^"]+)"', text):
