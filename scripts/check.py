@@ -48,7 +48,9 @@ for page in pages:
     preview = text.split('<a id="plugins"></a>', 1)[1].split('\n## ', 2)[1]
     sdk = 'https://github.com/fuxiaoai/dirdeck-plugins' + ('/blob/main/README.en.md' if page == pages[1] else '')
     assert all(term in preview for term in ['2.5', '2.4', 'SDK', f']({sdk})',
-        '](https://github.com/fuxiaoai/dirdeck-plugins/issues)']), page
+        '](https://github.com/fuxiaoai/dirdeck-plugins/issues/new?template=submit-plugin.yml)',
+        '](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose)']), page
+    assert f'href="{sdk}"' in intro, page
     for path in ('plugins/', 'plugins/docs/'):
         url = prefix + path
         assert f']({url})' in preview and f'href="{url}"' in intro, (page, url)

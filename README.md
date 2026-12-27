@@ -11,10 +11,13 @@
   <a href="https://dirdeck.com/">探索官网</a> ·
   <a href="https://dirdeck.com/benchmarks/">性能实测</a> ·
   <a href="https://dirdeck.com/guide/">使用说明</a> ·
-  <a href="https://dirdeck.com/plugins/">插件市场</a> ·
-  <a href="https://dirdeck.com/plugins/docs/">插件开发文档</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a> ·
   <a href="#wechat">微信用户交流群</a>
+</p>
+<p>
+  <a href="https://dirdeck.com/plugins/">插件市场</a> ·
+  <a href="https://dirdeck.com/plugins/docs/">开放能力与文档</a> ·
+  <a href="https://github.com/fuxiaoai/dirdeck-plugins">插件开源项目</a>
 </p>
 <p><sub>macOS 15 及以上 · 7 天全功能试用 · 无需注册 DirDeck 账号</sub></p>
 
@@ -169,7 +172,7 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 团队有固定的清单格式？参考[插件开发文档](https://dirdeck.com/plugins/docs/)和 [DirDeck 插件 SDK 与开源示例](https://github.com/fuxiaoai/dirdeck-plugins)，用 JavaScript 编写本地插件，直接从本机导入。
 
-[反馈插件问题](https://github.com/fuxiaoai/dirdeck-plugins/issues) · [反馈 DirDeck 应用问题](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose)
+[反馈应用或插件问题](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose) · [提议新插件](https://github.com/fuxiaoai/dirdeck-plugins/issues/new?template=submit-plugin.yml)
 
 ## 从下一份文件开始
 

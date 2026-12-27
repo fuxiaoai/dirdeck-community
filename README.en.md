@@ -11,10 +11,13 @@
   <a href="https://dirdeck.com/en/">Explore the website</a> ·
   <a href="https://dirdeck.com/en/benchmarks/">Benchmarks</a> ·
   <a href="https://dirdeck.com/en/guide/">User Guide</a> ·
-  <a href="https://dirdeck.com/en/plugins/">Plugin Marketplace</a> ·
-  <a href="https://dirdeck.com/en/plugins/docs/">Plugin Docs</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">Feedback & ideas</a> ·
   <a href="#wechat">WeChat group</a>
+</p>
+<p>
+  <a href="https://dirdeck.com/en/plugins/">Plugin Marketplace</a> ·
+  <a href="https://dirdeck.com/en/plugins/docs/">Developer Docs</a> ·
+  <a href="https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md">Open-source plugins</a>
 </p>
 <p><sub>macOS 15 or later · 7-day full-feature trial · No DirDeck account required</sub></p>
 
@@ -171,7 +174,7 @@ Did your teammate get every file? Use the Folder Diff plugin to spot missing, ex
 
 If your team needs a specific report format, use the [plugin docs](https://dirdeck.com/en/plugins/docs/) and [DirDeck plugin SDK and open-source examples](https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md) to build your own JavaScript plugin and install it locally.
 
-[Report a plugin issue](https://github.com/fuxiaoai/dirdeck-plugins/issues) · [Report a DirDeck app issue](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose)
+[Report an app or plugin issue](https://github.com/fuxiaoai/dirdeck-community/issues/new/choose) · [Suggest a plugin](https://github.com/fuxiaoai/dirdeck-plugins/issues/new?template=submit-plugin.yml)
 
 ## Start with your next file
 
