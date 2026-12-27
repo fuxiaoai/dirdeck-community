@@ -40,3 +40,11 @@ Starting from `83faaa1`, revision `492f2fc` puts the logo, native text title and
 [PR #78](https://github.com/fuxiaoai/dirdeck-community/pull/78) updates both READMEs. Product content at `0acd6f9` uses 14 website screenshots pinned to `4469a104ae08619ac5dbc9d8609cdc089c67ba7a`. Each page loads 1,171,924 image bytes including the icon and the invitation hosted at [dirdeck.com](https://dirdeck.com/support/#wechat).
 
 The offline checks and all 12 GitHub branch layouts passed. Both rendered QR codes decoded to the supplied invitation. An initial additional check sampled a long scroll after 450 ms, before the destination was visible. The browser check now clicks the group link in each language and waits for the whole code to enter the viewport. Both links passed on the updated run.
+
+## DirDeck 2.4 practical guides · 2026-12-27
+
+The two READMEs at `1103311` connect the relevant tasks to the matching language's File Mind Map, external-drive search and archive editing guides. They distinguish moving files from linking them and identify RAR as read-only. The lookup result now states the machine, indexed dataset and median. The invitation section points to the current support page and email because a static group QR code expires.
+
+- The new offline check rejected the previous embedded QR code. Both updated files passed `python3 scripts/check.py` and `git diff --check`.
+- Public GET requests returned HTTP 200 for both languages of all three walkthroughs, the benchmarks, the 2.4 changelog, support and the Website Edition activation guide. Both changelogs contained the linked 2.4 section. The English page also provides a mainland China storefront link because the global App Store URL can redirect to a regional landing page.
+- The signed-out GitHub branch check passed all 12 layouts across both languages, light and dark themes and 1440, 390 and 320 CSS pixels. Each README retains all 14 screenshots and the icon. Both WeChat shortcuts reached a visible invitation link with an email fallback. No broken anchors, missing images or horizontal overflows were found.
