@@ -1,6 +1,8 @@
 # <img src="assets/icon.png" width="40" height="40" align="absmiddle" alt="DirDeck icon"> Mac file management. Redefined. <sup><sub>[简体中文](README.md) · English</sub></sup>
 
-DirDeck is a file manager for Mac. Open project and delivery folders side by side, press Space to read documents inside an archive, or put a stack of PDFs in order before merging them. Find files, edit them and free up disk space in one app.
+**DirDeck is a next-generation file manager for Mac.** One workspace brings together [24 built-in tools](#features), with no extra plugins to install.
+
+“Can we go back to last week’s snow photo for the cover?” You remember the shot but can’t recall its name. Browse the photos in Waterfall view on the left, press Space to check the shot, then drag it into the delivery folder on the right. Add a watermark and zip it up with the PDF.
 
 <p>
   <a href="https://apps.apple.com/app/dirdeck/id6794571378?mt=12"><strong>View on the Mac App Store</strong></a> ·
@@ -14,21 +16,21 @@ DirDeck is a file manager for Mac. Open project and delivery folders side by sid
 
 ![DirDeck workspace with project, source and delivery folders side by side, plus tabs and favorites](assets/screenshots/workspaces.webp)
 
-## Three things to try in DirDeck 2.4
+<a id="features"></a>
 
-- **Pick photos from a shoot.** Switch to Feed or Waterfall view, zoom in on the thumbnails, then press Space to check the details of a shot.
-- **Link a contract to its deliverables.** In File Mind Map, draw a connection between files in different folders and add a note. Both files stay where they are.
-- **Pull one file out of a large ZIP64 archive.** Preview the file to make sure you have the right one, then drag it into your delivery folder.
+## 24 tools built into DirDeck 2.4
 
-On a Mac with an M4 Pro and 48 GB of memory, an exact filename lookup in Lightning Search took a median of 3.2 ms across one million indexed files. This excludes the time to build the index.
+| Task | Jump to an example |
+| --- | --- |
+| Find files | [Split panes](#browse) · [Tabs](#browse) · [Nested bookmarks](#browse) · [Lightning Search](#search) · [Super Preview](#preview) · [File Mind Map](#mind-map) |
+| Organize projects | [Workspaces](#browse) · [Desktop organization](#desktop) · [Folder icons](#desktop) · [Floating Files](#floating) |
+| Prepare a delivery | [Archives](#archives) · [Image tools](#tools) · [PDF tools](#tools) · [Format conversion](#tools) · [Batch rename](#tools) · [File templates](#tools) |
+| Connect tools and servers | [Custom context menus](#connect) · [Terminals and editors](#connect) · [Folder Sync](#connect) · [Network files](#connect) |
+| Free up space | [Disk Cleaner](#storage) · [Space Management](#storage) · [Space Analyzer](#storage) · [App Uninstaller](#storage) |
 
-[See the benchmark results](https://dirdeck.com/en/benchmarks/) · [Read the 2.4 release notes](https://dirdeck.com/en/changelog/#v2-4)
+[Read the 2.4 release notes](https://dirdeck.com/en/changelog/#v2-4) · [Explore optional plugins in the Website Edition 2.5 preview](#plugins)
 
-## From finding a file to freeing up space
-
-[Browse & organize](#browse) · [Super Preview](#preview) · [Archives](#archives) · [Lightning Search](#search) · [File tools](#tools) · [Disk cleanup](#storage) · [Desktop](#desktop) · [Within reach](#floating)
-
-<sub>Real product screenshots below show the Chinese interface. Features depend on your installed version; see the App Store and changelog for public release information.</sub>
+<sub>The screenshots below show the Chinese interface.</sub>
 
 <a id="browse"></a>
 
@@ -40,15 +42,19 @@ Keep references, work in progress and delivery folders in separate tabs. Group t
 
 ![Nested favorites, tabs and folders open side by side](assets/screenshots/nested-bookmarks.webp)
 
-**Forgot which subfolder a file is in?** View files from all subfolders in one list and filter them together. For a view of the whole project, expand branches in File Mind Map and press Space to preview a file. Drawing a connection leaves files in place. **Moving or renaming a file changes it on disk.** [Organize a project in File Mind Map →](https://dirdeck.com/en/guide/mind-map/)
+<a id="mind-map"></a>
+
+### Which photo went on which cover?
+
+Filter files from all subfolders in a single list. Open File Mind Map to connect each original to its cover and add a note about the version your client chose. Drawing a connection leaves files in place. **Moving or renaming a file changes it on disk.** [Organize a project in File Mind Map →](https://dirdeck.com/en/guide/mind-map/)
 
 ![Project folders and files expanded into branches in File Mind Map](assets/screenshots/file-mind-map.webp)
 
 <a id="preview"></a>
 
-## See what's inside. Then act on it.
+## Press Space to look inside
 
-Select a file and press **Space**. Preview 100+ formats, including images, PDFs, Office files, Markdown, audio and video. Explore folders and nested archives layer by layer. Once you've found the file, copy, rename, send or drag it out from the preview.
+Zoom in on the thumbnails in Feed or Waterfall view, then select a file and press **Space** to open Super Preview. Preview 100+ formats, including images, PDFs, Office files, Markdown, audio and video. Browse folders and nested archives layer by layer. Copy, rename, send or drag a file out of the preview.
 
 ![Super Preview showing a folder, a Markdown document and the menu for sending a file](assets/screenshots/side-folder.webp)
 
@@ -58,7 +64,7 @@ Select a file and press **Space**. Preview 100+ formats, including images, PDFs,
 
 ## Work inside archives like folders
 
-Received a whole archive but only need one photo? Browse inside and drag it out, without extracting everything. Drag ordinary files into writable archives, too. Rename files, organize folders or edit supported text files, then write the changes back to the archive.
+Received a large ZIP64 archive but only need one photo? Browse inside and drag it out, without extracting everything. Drag ordinary files into writable archives, too. Rename files, organize folders or edit supported text files, then write the changes back to the archive.
 
 ![Browsing an archive's folders and files with editing and file actions available inside](assets/screenshots/archive-browser.webp)
 
@@ -69,6 +75,8 @@ Create a ZIP, 7Z or TAR archive from a selection, or edit files inside a writabl
 ## A little clue is enough to start
 
 Lightning Search finds files by name, path and filters, with support for common Everything search syntax. Preview, copy, move or open a result directly, without navigating back to its folder. When you search file contents, results appear as matches turn up.
+
+On a Mac with an M4 Pro and 48 GB of memory, an exact filename lookup in Lightning Search took a median of **3.2 ms** across one million indexed files. This excludes the time to build the index. [See the benchmark results →](https://dirdeck.com/en/benchmarks/)
 
 ![A query, filters and results in the Lightning Search window](assets/screenshots/dd-search.webp)
 
@@ -112,7 +120,7 @@ Expand a category to review individual caches and logs before choosing what to c
 
 ## A desktop with room to work
 
-Group screenshots, documents and images automatically, or create dedicated areas for your projects. After granting access and enabling desktop management, search, preview and drag files right on the desktop. Grouping itself leaves files in place; move selected files into a new folder when you want to.
+Give your Originals and Delivery folders different icon colors so you can tell them apart at a glance. Enable desktop management and grant access to group screenshots, documents and images automatically, or create an area for each project. Search, preview and drag files right on the desktop. Grouping leaves files in place.
 
 ![Desktop organization with grouped files and file tools available from the desktop](assets/screenshots/desktop-organizer.webp)
 
@@ -126,17 +134,31 @@ While DirDeck is running, move the pointer to your configured screen edge to rev
 
 Collect files across windows in **File Transit**, then drag a group out when you reach its destination. The **Floating Orb** brings actions such as back, forward, compression and gathering files near your pointer. Choose and order the actions to suit your habits.
 
-### Keep your familiar Mac habits
+<a id="connect"></a>
 
-Import Finder favorites and keep using existing tags. Filter Recent items to show only files or folders. Customize context menus, folder icons, terminals and editors. Connect to SMB, AFP, NFS, WebDAV and read-only FTP through macOS-supported methods; writing depends on the protocol and server permissions.
+## Bring your tools and NAS into the workspace
+
+- **Customize the context menu.** Keep the actions you use most and choose your preferred terminal and editor. Import Finder favorites and keep your existing tags.
+- **Open a server from the sidebar.** Browse files over SMB, SFTP, WebDAV, AFP or NFS. Write access depends on the protocol and server permissions. FTP is read-only.
+- **Sync your delivery folder.** Set the direction and filters, then preview changes before you run the sync. Files found only at the destination stay there. Scheduled tasks run while DirDeck is open. [Connect to a server and set up Folder Sync →](https://dirdeck.com/en/guide/network-sync/)
+
+<a id="plugins"></a>
+
+## Optional custom plugins · Website Edition 2.5 preview
+
+**Custom plugins are exclusive to the Website Edition 2.5 preview. The current Mac App Store release (2.4) does not support them.** All 24 tools above work without plugins.
+
+Did your teammate get every file? Use the Folder Diff plugin to spot missing, extra or changed files, then export a delivery list with file sizes using Folder Tree & List.
+
+If your team needs a specific report format, use the [DirDeck plugin SDK and open-source examples](https://github.com/fuxiaoai/dirdeck-plugins/blob/main/README.en.md) to build your own local plugin in JavaScript.
 
 ## Start with your next file
 
 **[View on the Mac App Store →](https://apps.apple.com/app/dirdeck/id6794571378?mt=12)** · [Mainland China storefront](https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12)
 
-Requires macOS 15 or later. Try all features free for 7 days; the trial ends without an automatic charge. Afterward, choose annual or lifetime access. Annual access renews automatically; prices and purchase terms are shown in the App Store and purchase screen.
+Requires macOS 15 or later. Try all features of the App Store Edition free for 7 days. The trial ends without an automatic charge. Afterward, choose annual or lifetime access. Annual access renews automatically. See the App Store and purchase screen for prices and terms.
 
-Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, the [Website Edition preview](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
+Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, [Website Edition 2.4](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
 
 [Website](https://dirdeck.com/en/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [DirDeck vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
 

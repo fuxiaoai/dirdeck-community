@@ -7,6 +7,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 pages = [root / 'README.md', root / 'README.en.md']
 anchor_sets = []
+feature_targets = []
 for page in pages:
     text = page.read_text()
     anchors = set(re.findall(r'<a id="([^"]+)"', text))
@@ -26,9 +27,22 @@ for page in pages:
     assert 'https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12' in text, page
     for path in ['changelog/#v2-4', 'benchmarks/', 'direct/']:
         assert prefix + path in text, (page, path)
+    catalog = text.split('<a id="features"></a>', 1)
+    assert len(catalog) == 2 and '24' in catalog[0] and '2.5' not in catalog[0], page
+    rows = [re.findall(r'\[([^\]]+)\]\(#([\w-]+)\)', row)
+            for row in catalog[1].split('\n<a id="', 1)[0].splitlines() if row.startswith('| ')]
+    rows = [row for row in rows if row]
+    assert [len(row) for row in rows] == [6, 4, 6, 4, 4], (page, rows)
+    assert len({label for row in rows for label, _ in row}) == 24, page
+    feature_targets.append([target for row in rows for _, target in row])
+    assert 'plugins' not in feature_targets[-1], page
+    preview = text.split('<a id="plugins"></a>', 1)[1].split('\n## ', 2)[1]
+    sdk = 'https://github.com/fuxiaoai/dirdeck-plugins' + ('/blob/main/README.en.md' if page == pages[1] else '')
+    assert all(term in preview for term in ['2.5', '2.4', 'SDK', f']({sdk})']), page
     sections = {
-        'browse': 'guide/mind-map/',
+        'mind-map': 'guide/mind-map/',
         'search': 'guide/search-files/',
+        'connect': 'guide/network-sync/',
         'archives': 'articles/edit-zip-7z-without-extracting-mac/',
     }
     for anchor, path in sections.items():
@@ -57,6 +71,7 @@ for page in pages:
     assert 'issues/new?template=feature_request.yml' in text
     assert 'mailto:fxapps@163.com' in text
 assert anchor_sets[0] == anchor_sets[1]
+assert feature_targets[0] == feature_targets[1]
 assert re.findall(r'assets/screenshots/[^)]+', pages[0].read_text()) == re.findall(r'assets/screenshots/[^)]+', pages[1].read_text())
 manifest = json.loads((root / 'assets/sources.json').read_text())
 assert re.fullmatch('[0-9a-f]{40}', manifest['sourceCommit'])
@@ -66,4 +81,4 @@ for asset in manifest['screenshots']:
     assert hashlib.sha256(data).hexdigest() == asset['outputSha256'], asset['output']
 assert '应用源代码' in pages[0].read_text()
 assert "does not contain the application's source code" in pages[1].read_text()
-print('PASS: bilingual anchors, links, image parity, <2 MB/page, publication boundaries and asset hashes')
+print('PASS: 24 built-in tools, separate plugin preview, bilingual anchors, links, image parity, <2 MB/page, publication boundaries and asset hashes')
