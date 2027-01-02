@@ -2,13 +2,14 @@
 
 **DirDeck is a file manager for Mac.** Open your source and delivery folders side by side. Use [24 built-in tools](#features) to find a photo, preview it, rename it and pack it into a ZIP.
 
-**[DirDeck 2.5 has been submitted for Mac App Store review](#whats-new).** The current website download is [2.4 (200)](https://dirdeck.com/en/direct/).
+**[DirDeck 2.5 Website Edition is now available](https://dirdeck.com/en/direct/) ([see what’s new](#whats-new)).** The Mac App Store edition is currently 2.4 while 2.5 is in App Store review.
 
 “Can we go back to last week’s snow photo for the cover?” You remember the shot but can’t recall its name. Browse the photos in Waterfall view on the left, press Space to check the shot, then drag it into the delivery folder on the right. Add a watermark and zip it up with the PDF.
 
 <p>
   <a href="https://apps.apple.com/app/dirdeck/id6794571378?mt=12"><strong>View on the Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/en/">Explore the website</a> ·
+  <a href="https://dirdeck.com/en/compare/">Comparisons</a> ·
   <a href="https://dirdeck.com/en/benchmarks/">Benchmarks</a> ·
   <a href="https://dirdeck.com/en/guide/">User Guide</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">Feedback & ideas</a> ·
@@ -25,7 +26,7 @@
 
 <a id="whats-new"></a>
 
-## What’s new in 2.5 (in review)
+## What’s new in 2.5 (Website Edition live · App Store in review)
 
 - **Shake Drop.** Shake the pointer while dragging a photo, then drop it on the Staging Shelf or send it via AirDrop. You can put cropping and compression within reach, too.
 - **Cross-Device Transfer.** Connect your phone and Mac to the same Wi-Fi and scan a code to send files and text both ways. Drag a folder to Cross-Device Transfer in the sidebar so the recipient can pick files to download in a browser.
@@ -166,7 +167,7 @@ Collect files across windows in **File Transit**, then drag a group out when you
 
 ## Using custom plugins in Website Edition 2.5
 
-**The Mac App Store Edition does not support custom plugins. They require Website Edition 2.5 and are unavailable in the current 2.4 download.** You can already browse the [Plugin Marketplace](https://dirdeck.com/en/plugins/).
+**Custom plugins are now available in Website Edition 2.5. The Mac App Store Edition and 2.4 do not support plugins.** You can browse the [Plugin Marketplace](https://dirdeck.com/en/plugins/) anytime.
 
 In Website Edition 2.5, open Settings → Advanced Features, turn on Custom Plugins and select Discover. Preview each tool and review the permissions it requests before installing. Right-click your files and open File Toolbox to see which plugins work with your selection.
 
@@ -182,9 +183,15 @@ If your team needs a specific report format, use the [plugin docs](https://dirde
 
 Requires macOS 15 or later. Try all features of the App Store Edition free for 7 days. The trial ends without an automatic charge. Afterward, choose annual or lifetime access. Annual access renews automatically. See the App Store and purchase screen for prices and terms.
 
-Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, [Website Edition 2.4](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
+Want folders to open in DirDeck by default? On a supported Mac running macOS 26 or later, [Website Edition 2.5](https://dirdeck.com/en/direct/) can use your active annual subscription or lifetime access from the App Store Edition on the same Mac. Use the App Store Edition for trials, purchases and renewals.
 
-[Website](https://dirdeck.com/en/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [DirDeck vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
+### Comparisons & Practical Guides
+
+- **Mac File Manager Comparisons**: [All 32-Task Comparisons](https://dirdeck.com/en/compare/) · [vs. Apple Finder](https://dirdeck.com/en/compare/dirdeck-vs-finder/) · [vs. QSpace Pro](https://dirdeck.com/en/compare/dirdeck-vs-qspace/) · [vs. ForkLift 4](https://dirdeck.com/en/compare/dirdeck-vs-forklift/) · [vs. Path Finder](https://dirdeck.com/en/compare/dirdeck-vs-path-finder/) · [vs. Commander One](https://dirdeck.com/en/compare/dirdeck-vs-commander-one/) · [vs. Bloom](https://dirdeck.com/en/compare/dirdeck-vs-bloom/) · [One App vs. 5 Utilities](https://dirdeck.com/en/compare/all-in-one-vs-separate-mac-apps/)
+- **Feature Solutions**: [Mac Finder Alternative](https://dirdeck.com/en/finder-alternative/) · [Everything Alternative for Mac](https://dirdeck.com/en/everything-for-mac/) · [Mac Archive Manager](https://dirdeck.com/en/archive-manager-mac/) · [Super Preview (100+ Formats)](https://dirdeck.com/en/super-preview-mac/) · [Desktop Organizer & File Shelf](https://dirdeck.com/en/desktop-organizer-mac/) · [Disk Map & Cleaner](https://dirdeck.com/en/disk-cleaner-mac/) · [Offline File Toolbox](https://dirdeck.com/en/file-toolbox-mac/)
+- **Step-by-Step How-Tos**: [Compress PDF on Mac](https://dirdeck.com/en/guide/compress-pdf-mac/) · [Merge PDFs & Photos](https://dirdeck.com/en/guide/merge-pdf-mac/) · [Batch Rename Files](https://dirdeck.com/en/guide/batch-rename-mac/) · [Convert OFD to PDF Offline](https://dirdeck.com/en/guide/ofd-to-pdf-mac/) · [Batch Convert HEIC to JPG](https://dirdeck.com/en/guide/heic-to-jpg-mac/)
+
+[Website](https://dirdeck.com/en/) · [User Guide](https://dirdeck.com/en/guide/) · [Changelog](https://dirdeck.com/en/changelog/) · [Contact](https://dirdeck.com/en/support/) · [Privacy](https://dirdeck.com/en/privacy/) · [Terms](https://dirdeck.com/en/terms/)
 
 <a id="wechat"></a>
 
