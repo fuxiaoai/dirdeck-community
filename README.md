@@ -2,13 +2,14 @@
 
 **DirDeck 是一款 Mac 文件管理器。** 把素材库和交付目录并排打开，从找图、预览到改名、打包，[24 项内置工具](#features)都能直接用。
 
-**[DirDeck 2.5 已提交 Mac App Store 审核](#whats-new)**，官网当前提供 [2.4（200）](https://dirdeck.com/direct/)。
+**[DirDeck 2.5 官网版已发布](https://dirdeck.com/direct/)（[查看 2.5 更新](#whats-new)）**，Mac App Store 版当前为 2.4，2.5 正在审核中。
 
 「封面还是用上周那张雪景吧。」交稿前收到客户这句话，你记得画面，却忘了文件名。左边开素材库，在瀑布流里找到原图，按空格确认。拖到右边的交付目录，加上水印，和 PDF 一起打成 ZIP。
 
 <p>
   <a href="https://apps.apple.com/cn/app/dirdeck/id6794571378?mt=12"><strong>前往 Mac App Store</strong></a> ·
   <a href="https://dirdeck.com/">探索官网</a> ·
+  <a href="https://dirdeck.com/compare/">产品对比</a> ·
   <a href="https://dirdeck.com/benchmarks/">性能实测</a> ·
   <a href="https://dirdeck.com/guide/">使用说明</a> ·
   <a href="https://github.com/fuxiaoai/dirdeck-community/issues/new/choose">反馈与建议</a> ·
@@ -25,7 +26,7 @@
 
 <a id="whats-new"></a>
 
-## 2.5 有哪些变化？（审核中）
+## 2.5 有哪些变化？（官网版已发布 · 商店版审核中）
 
 - **甩一甩。** 拖着照片轻晃鼠标，松手放进暂存架，或用隔空投送发给同事。经常发图的话，也可以把裁剪和压缩放到鼠标旁边。
 - **跨设备传输。** 手机和 Mac 连上同一 Wi-Fi，扫码就能互传文件和文字。把整个文件夹拖到侧边栏的「跨设备传输」，对方可以在浏览器里挑选要下载的文件。
@@ -164,7 +165,7 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 ## 在官网版 2.5 里使用自定义插件
 
-**自定义插件仅限官网版 2.5，商店版不支持，当前可下载的官网版 2.4 也不包含这项功能。** 可以先到[插件市场](https://dirdeck.com/plugins/)看看有哪些工具。
+**自定义插件现已随官网版 2.5 发布，Mac App Store 商店版与 2.4 均不支持安装插件。** 可以先到[插件市场](https://dirdeck.com/plugins/)看看有哪些工具。
 
 在官网版 2.5 的「设置 → 高级功能」里开启「自定义插件」，点「发现」，先看效果和所需权限，再决定是否安装。选中文件，右键打开「文件工具箱」，就能看到适合这些文件的插件操作。
 
@@ -180,9 +181,15 @@ DirDeck 运行时，把鼠标移到设好的屏幕边缘，**文件浮窗**就�
 
 macOS 15 及以上。商店版首次使用可体验 7 天全部功能，试用本身不自动扣费。到期后可选择年度或终身使用权。年度使用权自动续费，价格与购买条件以 App Store 和购买页面为准。
 
-想让文件夹默认用 DirDeck 打开？在支持的 Mac 上使用 macOS 26 或以上系统，可安装[官网版 2.4](https://dirdeck.com/direct/)，沿用同一台 Mac 上有效的商店版年订阅或永久使用权。首次试用、购买和续订请用商店版。
+想让文件夹默认用 DirDeck 打开？在支持的 Mac 上使用 macOS 26 或以上系统，可安装[官网版 2.5](https://dirdeck.com/direct/)，沿用同一台 Mac 上有效的商店版年订阅或永久使用权。首次试用、购买和续订请用商店版。
 
-[官网](https://dirdeck.com/) · [Mac 版 Everything 搜索](https://dirdeck.com/everything-for-mac/) · [压缩包免解压编辑](https://dirdeck.com/archive-manager-mac/) · [对比 Apple 访达](https://dirdeck.com/compare/dirdeck-vs-finder/) · [使用说明](https://dirdeck.com/guide/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
+### 产品对比与实用专题
+
+- **对比选型**：[Mac 文件管理器总对比](https://dirdeck.com/compare/) · [对比 Apple 访达 (Finder)](https://dirdeck.com/compare/dirdeck-vs-finder/) · [对比 QSpace Pro](https://dirdeck.com/compare/dirdeck-vs-qspace/) · [对比 ForkLift 4](https://dirdeck.com/compare/dirdeck-vs-forklift/) · [对比 Path Finder](https://dirdeck.com/compare/dirdeck-vs-path-finder/) · [对比 Commander One](https://dirdeck.com/compare/dirdeck-vs-commander-one/) · [对比 Bloom](https://dirdeck.com/compare/dirdeck-vs-bloom/) · [一站式 vs 多款工具](https://dirdeck.com/compare/all-in-one-vs-separate-mac-apps/)
+- **高频功能专题**：[Mac Finder 替代](https://dirdeck.com/finder-alternative/) · [Mac 版 Everything 搜索](https://dirdeck.com/everything-for-mac/) · [压缩包免解压编辑](https://dirdeck.com/archive-manager-mac/) · [100+ 格式超级预览](https://dirdeck.com/super-preview-mac/) · [桌面整理与文件浮窗](https://dirdeck.com/desktop-organizer-mac/) · [磁盘热力图与安全清理](https://dirdeck.com/disk-cleaner-mac/) · [本地文件工具箱](https://dirdeck.com/file-toolbox-mac/)
+- **高频操作指南**：[压缩 PDF](https://dirdeck.com/guide/compress-pdf-mac/) · [合并 PDF 与图片](https://dirdeck.com/guide/merge-pdf-mac/) · [批量重命名](https://dirdeck.com/guide/batch-rename-mac/) · [OFD 发票离线转 PDF](https://dirdeck.com/guide/ofd-to-pdf-mac/) · [HEIC 批量转 JPG](https://dirdeck.com/guide/heic-to-jpg-mac/)
+
+[官网](https://dirdeck.com/) · [使用说明](https://dirdeck.com/guide/) · [更新日志](https://dirdeck.com/changelog/) · [联系方式](https://dirdeck.com/support/) · [隐私政策](https://dirdeck.com/privacy/) · [使用条款](https://dirdeck.com/terms/)
 
 <a id="wechat"></a>
 

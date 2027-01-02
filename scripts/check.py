@@ -31,8 +31,10 @@ for page in pages:
     assert len(catalog) == 2 and '24' in catalog[0], page
     zh = page == pages[0]
     intro, updates = catalog[0].split('<a id="whats-new"></a>')
-    assert (('2.5 已提交 Mac App Store 审核' in intro and '2.4（200）' in intro) if zh
-            else ('2.5 has been submitted for Mac App Store review' in intro and '2.4 (200)' in intro)), page
+    assert (('2.5 官网版已发布' in intro and '2.5 正在审核中' in intro) if zh
+            else ('DirDeck 2.5 Website Edition is now available' in intro and '2.5 is in App Store review' in intro)), page
+    for cmp_path in ('compare/', 'compare/dirdeck-vs-qspace/', 'finder-alternative/', 'guide/ofd-to-pdf-mac/', 'guide/heic-to-jpg-mac/'):
+        assert prefix + cmp_path in text, (page, cmp_path)
     assert f']({prefix}changelog/#v2-5)' in updates and '](#plugins)' in updates, page
     expected = (['甩一甩', '跨设备传输', '一键分屏', '悬浮玻璃', '开放能力'] if zh else
                 ['Shake Drop', 'Cross-Device Transfer', 'One-Click Split', 'floating glass', 'Open Capabilities'])
@@ -54,7 +56,7 @@ for page in pages:
     for path in ('plugins/', 'plugins/docs/'):
         url = prefix + path
         assert f']({url})' in preview and f'href="{url}"' in intro, (page, url)
-    assert ('商店版不支持' if zh else 'The Mac App Store Edition does not support') in preview, page
+    assert ('商店版与 2.4 均不支持' if zh else 'The Mac App Store Edition and 2.4 do not support') in preview, page
     assert 'https://github.com/fuxiaoai/dirdeck-community/issues/new/choose' in intro, page
     sections = {
         'mind-map': 'guide/mind-map/',
